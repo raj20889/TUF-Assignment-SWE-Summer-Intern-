@@ -1,5 +1,8 @@
 .App {
-  text-align: center;
+  min-height: 100vh;
+ 
+  padding: 10px;
+  font-family: 'Georgia', 'Times New Roman', serif;
 }
 
 .App-logo {
@@ -34,5 +37,108 @@
   }
   to {
     transform: rotate(360deg);
+  }
+}
+
+.calendar-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  background: #f9f9f9; /* Light paper-like background */
+  border-radius: 16px; /* Slightly rounded corners */
+  padding: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+  border: 1px solid #dcdcdc; /* Light gray border */
+  overflow: hidden; /* Ensures no content spills out */
+}
+
+.calendar-header {
+  background: #4caf50; /* Green header for month/year */
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-bottom: 2px solid #388e3c; /* Darker green border */
+}
+
+.calendar-body {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr); /* 7 columns for days */
+  gap: 10px;
+  padding: 20px 0;
+}
+
+.day-cell {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  text-align: center;
+  padding: 10px;
+  font-size: 1rem;
+  font-weight: 500;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.day-cell:hover {
+  background: #f1f1f1; /* Slight hover effect */
+  cursor: pointer;
+}
+
+/* Updated the Notes section to improve its design */
+.notes-section {
+  background: #fff8e1; /* Light yellow background for notes */
+  border: 1px solid #ffecb3; /* Subtle yellow border */
+  border-radius: 12px; /* Rounded corners */
+  padding: 15px;
+  margin-top: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Soft shadow */
+}
+
+.notes-header {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #ff9800; /* Orange header text */
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.notes-content {
+  font-size: 1rem;
+  color: #5d4037; /* Brown text for readability */
+  line-height: 1.6;
+}
+
+.notes-content p {
+  margin-bottom: 10px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .calendar-page {
+    padding: 15px;
+  }
+
+  .calendar-body {
+    grid-template-columns: repeat(2, 1fr); /* Stack days in 2 columns */
+    gap: 5px;
+  }
+
+  .day-cell {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+
+  .notes-section {
+    padding: 10px;
+  }
+
+  .notes-header {
+    font-size: 1.1rem;
+  }
+
+  .notes-content {
+    font-size: 0.9rem;
   }
 }

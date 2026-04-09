@@ -1,0 +1,55 @@
+.calendar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  transform: scale(0.8); /* Reduce the overall size */
+}
+
+.calendar-header {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.calendar-day {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #ccc;
+  padding: 10px;
+  cursor: pointer;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+}
+
+.calendar-day.start-date {
+  background-color: #4caf50;
+  color: white;
+}
+
+.calendar-day.end-date {
+  background-color: #2196f3;
+  color: white;
+}
+
+.notes-section {
+  margin-top: 20px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.notes-section textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}

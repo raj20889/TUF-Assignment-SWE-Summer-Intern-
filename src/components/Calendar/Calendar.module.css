@@ -1,0 +1,82 @@
+.calendarContainer {
+  background: #fffaf0;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #8b5a2b;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.daysGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+.dateCell {
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+  background: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  font-weight: 500;
+}
+
+.dateCell:hover {
+  transform: scale(1.05);
+  background: #f5e6d3;
+}
+
+.otherMonth {
+  color: #ccc;
+  background: #faf5eb;
+}
+
+.startDate {
+  background: #4caf50 !important;
+  color: white !important;
+  box-shadow: 0 0 0 2px #2e7d32;
+}
+
+.endDate {
+  background: #f44336 !important;
+  color: white !important;
+  box-shadow: 0 0 0 2px #c62828;
+}
+
+.inRange {
+  background: #c8e6c9;
+  color: #2e7d32;
+  border-radius: 8px;
+}
+
+.dateNumber {
+  font-size: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .calendarContainer {
+    padding: 12px;
+  }
+  .dateNumber {
+    font-size: 0.8rem;
+  }
+  .daysGrid {
+    gap: 4px;
+  }
+}
